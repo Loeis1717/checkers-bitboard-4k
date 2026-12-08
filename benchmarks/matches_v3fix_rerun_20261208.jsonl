@@ -1,0 +1,17 @@
+{"match": "V3FIX25k_vs_OLD_E6", "game": 0, "result": "W", "A_time": 13.7, "A_moves": 33, "B_time": 3.5, "B_moves": 33}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 1, "result": "D", "A_time": 43.0, "A_moves": 85, "B_time": 7.8, "B_moves": 84}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 2, "result": "D", "A_time": 60.0, "A_moves": 136, "B_time": 12.0, "B_moves": 135}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 3, "result": "W", "A_time": 74.8, "A_moves": 160, "B_time": 14.2, "B_moves": 158}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 4, "result": "D", "A_time": 90.9, "A_moves": 202, "B_time": 17.3, "B_moves": 201}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 5, "result": "D", "A_time": 115.0, "A_moves": 250, "B_time": 21.1, "B_moves": 248}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 6, "result": "W", "A_time": 131.7, "A_moves": 289, "B_time": 22.8, "B_moves": 287}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 7, "result": "D", "A_time": 149.4, "A_moves": 341, "B_time": 25.0, "B_moves": 338}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 8, "result": "W", "A_time": 161.2, "A_moves": 370, "B_time": 27.2, "B_moves": 367}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 9, "result": "W", "A_time": 169.6, "A_moves": 392, "B_time": 28.7, "B_moves": 388}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 10, "result": "W", "A_time": 182.0, "A_moves": 429, "B_time": 30.4, "B_moves": 425}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 11, "result": "W", "A_time": 193.5, "A_moves": 458, "B_time": 31.4, "B_moves": 453}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 12, "result": "W", "A_time": 203.3, "A_moves": 483, "B_time": 33.5, "B_moves": 478}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 13, "result": "W", "A_time": 214.5, "A_moves": 509, "B_time": 35.4, "B_moves": 503}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 14, "result": "W", "A_time": 225.4, "A_moves": 534, "B_time": 37.1, "B_moves": 528}
+{"match": "V3FIX25k_vs_OLD_E6", "game": 15, "result": "W", "A_time": 234.0, "A_moves": 559, "B_time": 38.5, "B_moves": 552}
+{"match": "V3FIX25k_vs_OLD_E6", "games": 16, "W": 11, "D": 5, "L": 0, "score": 0.844, "elo_diff_vs_opp": 293.0, "A_s_per_move": 0.419, "B_s_per_move": 0.07, "A_mean_depth": 9.3}
